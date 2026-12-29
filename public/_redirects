@@ -1,18 +1,9 @@
-# Anciens liens .html : redirection permanente vers les routes propres
+
 /apropos.html /apropos 301
 /competences.html /competences 301
 /contact.html /contact 301
 /projets.html /projets 301
+/licence.html /licence 301
 /projet-001.html /projet-001 301
 /projet-002.html /projet-002 301
-/licence.html /licence 301
 /index.html / 301
-
-# Anciennes formes /index.html des pages en dossiers
-/apropos/index.html /apropos 301
-/competences/index.html /competences 301
-/contact/index.html /contact 301
-/projets/index.html /projets 301
-/projet-001/index.html /projet-001 301
-/projet-002/index.html /projet-002 301
-/licence/index.html /licence 301
