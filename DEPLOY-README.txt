@@ -1,19 +1,19 @@
-MAHANDRY HERY RANDRIAMALALA — PREMIUM PORTFOLIO
+MAHANDRY HERY RANDRIAMALALA — PREMIUM PORTFOLIO V3
 
 URL de destination : https://mg.mahandryrandriamalala04.workers.dev/
-URL de contact : https://mg.mahandryrandriamalala04.workers.dev/contact.html
 Worker name : mg
-Account subdomain : mahandryrandriamalala04
+Compte Cloudflare : sous-domaine mahandryrandriamalala04
 
-Pages : index.html, apropos.html, competences.html, projets.html, contact.html
-Images : portrait.png (portrait détouré) et portrait-original.jpg (photo fournie)
-Réseaux : Facebook et WhatsApp uniquement. Aucun LinkedIn.
+Nouveautés :
+- Interface claire premium et responsive (Android, iOS, PC)
+- Icônes Facebook et WhatsApp en SVG
+- Pages profil, compétences, projets, contact et licence
+- Informations biographiques et scolaires fournies
+- PWA installable (manifest + service worker)
+- SEO, sitemap et Person Schema
+- Dissuasion simple de sélection/copie (contournable par les outils du navigateur)
 
-Déploiement avec Wrangler :
-1. Extraire ce ZIP.
-2. Ouvrir un terminal dans ce dossier.
-3. Lancer : npx wrangler deploy
-4. Se connecter à Cloudflare et sélectionner le compte correspondant au sous-domaine mahandryrandriamalala04.
-5. Vérifier l'URL cible.
+Déploiement : extraire le ZIP, ouvrir un terminal dans le dossier et lancer :
+npx wrangler deploy
 
-Le déploiement réel n'est pas effectué depuis cette session : il nécessite une connexion/autorisation Cloudflare dans votre environnement.
+Connectez-vous à Cloudflare et choisissez le compte correspondant. Ne partagez jamais votre mot de passe ou API token.
