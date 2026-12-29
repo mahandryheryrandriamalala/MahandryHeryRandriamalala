@@ -1,14 +1,21 @@
-# Portfolio Mahandry Hery RANDRIAMALALA
+# Portfolio — Mahandry Hery RANDRIAMALALA (V4)
 
-Fichiers du site statique :
-- `index.html` : contenu, métadonnées SEO et données structurées Person
-- `style.css` : design responsive
-- `app.js` : menu mobile et année automatique
+## Pages publiques
+- `/` : Accueil
+- `/apropos` : À propos
+- `/competences` : Compétences
+- `/projets` : Catalogue des projets
+- `/projet-001` : Fiche détaillée MadBet
+- `/projet-002` : Fiche détaillée MadaEarn
+- `/contact` : Contact
+- `/licence` : Licence
 
-## Avant publication
-1. Remplacer le monogramme MH par une vraie photo professionnelle (si souhaité).
-2. Le lien Facebook et WhatsApp sont déjà intégrés ; ajouter le lien LinkedIn lorsqu’il sera disponible.
-3. Vérifier les descriptions et projets pour qu'ils correspondent exactement à ton parcours.
-4. Créer `robots.txt` et `sitemap.xml` à la racine avant l'étape de déploiement/indexation.
+Les fichiers `.html` historiques sont conservés en parallèle. Les routes propres sont servies par des dossiers contenant `index.html`.
 
-URL cible prévue : https://mg.mahandryheryrandriamalala.workers.dev/
+## Déploiement Cloudflare Workers
+Le dossier `public/` contient les assets du site. Le fichier `wrangler.toml` garde le nom du Worker `mg`.
+Depuis le dossier du projet, exécuter `npx wrangler deploy` après authentification Cloudflare.
+
+## Notes
+- Les statuts et descriptions des projets sont formulés selon les informations disponibles et doivent être mis à jour si leur avancement change.
+- Le blocage de copie dans le navigateur n'est qu'une dissuasion légère, pas une protection technique.

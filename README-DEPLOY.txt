@@ -1,17 +1,11 @@
-PORTFOLIO MAHANDRY HERY RANDRIAMALALA — PUBLICATION
+PORTFOLIO MAHANDRY HERY RANDRIAMALALA — V4
 
-URL visée : https://mg.mahandryheryrandriamalala.workers.dev/
-Nom du Worker : mg
-Sous-domaine de compte Cloudflare : mahandryheryrandriamalala
+Routes : /, /apropos, /competences, /projets, /projet-001, /projet-002, /contact, /licence.
 
-Méthode CLI (si Node.js est installé) :
-1. Extraire le ZIP.
-2. Ouvrir un terminal dans le dossier extrait.
-3. Exécuter : npx wrangler deploy
-4. Se connecter à Cloudflare si Wrangler le demande et choisir le compte dont le sous-domaine est mahandryheryrandriamalala.
-5. Vérifier le site à l'URL visée.
+Déploiement :
+1. Ouvrir un terminal dans ce dossier.
+2. Se connecter à Cloudflare avec `npx wrangler login`.
+3. Vérifier le compte et le Worker cible `mg`.
+4. Lancer `npx wrangler deploy`.
 
-Le dossier public contient index.html, style.css, app.js, portrait.png, robots.txt et sitemap.xml.
-Ne partagez jamais votre mot de passe ou votre API token dans le chat.
-
-Remarque : le déploiement n'est pas encore effectué. Il faut l'autorisation de connexion Cloudflare sur votre appareil.
+Le dossier `public/` contient le site publié.
