@@ -1,11 +1,13 @@
-PORTFOLIO MAHANDRY HERY RANDRIAMALALA — V4
+PORTFOLIO MAHANDRY HERY RANDRIAMALALA — VERSION CORRIGÉE
 
-Routes : /, /apropos, /competences, /projets, /projet-001, /projet-002, /contact, /licence.
+IMPORTANT : déployer depuis la racine du projet, là où se trouve wrangler.toml.
+Le site publié est le dossier public/ uniquement.
 
-Déploiement :
-1. Ouvrir un terminal dans ce dossier.
-2. Se connecter à Cloudflare avec `npx wrangler login`.
-3. Vérifier le compte et le Worker cible `mg`.
-4. Lancer `npx wrangler deploy`.
+Commandes :
+1. npx wrangler login
+2. npx wrangler deploy
 
-Le dossier `public/` contient le site publié.
+Worker cible : mg
+URL : https://mg.mahandryheryrandriamalala.workers.dev
+
+Les anciennes URL .html sont redirigées vers les URL sans extension par public/_redirects.

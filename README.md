@@ -1,21 +1,29 @@
-# Portfolio — Mahandry Hery RANDRIAMALALA (V4)
+# Portfolio — Mahandry Hery RANDRIAMALALA
 
-## Pages publiques
-- `/` : Accueil
-- `/apropos` : À propos
-- `/competences` : Compétences
-- `/projets` : Catalogue des projets
-- `/projet-001` : Fiche détaillée MadBet
-- `/projet-002` : Fiche détaillée MadaEarn
-- `/contact` : Contact
-- `/licence` : Licence
+## Structure publiée
+Le site est servi depuis `public/` uniquement (déclaré dans `wrangler.toml`).
+Il n'existe qu'une seule copie des ressources communes :
+- `public/style.css`
+- `public/app.js`
+- `public/index.html`
 
-Les fichiers `.html` historiques sont conservés en parallèle. Les routes propres sont servies par des dossiers contenant `index.html`.
+Les pages sont chacune servies depuis leur dossier :
+- `/` → `public/index.html`
+- `/apropos` → `public/apropos/index.html`
+- `/competences` → `public/competences/index.html`
+- `/projets` → `public/projets/index.html`
+- `/projet-001` → `public/projet-001/index.html`
+- `/projet-002` → `public/projet-002/index.html`
+- `/contact` → `public/contact/index.html`
+- `/licence` → `public/licence/index.html`
 
-## Déploiement Cloudflare Workers
-Le dossier `public/` contient les assets du site. Le fichier `wrangler.toml` garde le nom du Worker `mg`.
-Depuis le dossier du projet, exécuter `npx wrangler deploy` après authentification Cloudflare.
+## URL sans extension
+`public/_redirects` redirige explicitement les anciennes URL `.html` vers les URL propres.
+`html_handling = "drop-trailing-slash"` configure aussi les routes de dossiers sans slash final.
 
-## Notes
-- Les statuts et descriptions des projets sont formulés selon les informations disponibles et doivent être mis à jour si leur avancement change.
-- Le blocage de copie dans le navigateur n'est qu'une dissuasion légère, pas une protection technique.
+## Déploiement
+Depuis la racine de ce dossier :
+1. `npx wrangler login`
+2. `npx wrangler deploy`
+
+Le Worker ciblé est `mg` et les fichiers publiés proviennent exclusivement de `public/`.

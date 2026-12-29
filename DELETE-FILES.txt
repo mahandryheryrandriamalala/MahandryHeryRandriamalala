@@ -1,29 +1,5 @@
-IMPORTANT — SUPPRIMER CES FICHIERS DE public/ DANS LE PROJET PRINCIPAL
+AUCUN FICHIER À SUPPRIMER APRÈS EXTRACTION.
 
-Ces fichiers sont des doublons des pages dans les dossiers correspondants.
-Les conserver crée un conflit de routage et peut afficher les URL avec .html.
-
-public/apropos.html
-public/competences.html
-public/contact.html
-public/projets.html
-public/licence.html
-
-NE PAS supprimer les pages canoniques suivantes :
-public/apropos/index.html
-public/competences/index.html
-public/contact/index.html
-public/projets/index.html
-public/licence/index.html
-
-Conserver également public/index.html, public/projet-001/index.html et
-public/projet-002/index.html.
-
-Après application :
-- Remplacer le wrangler.toml à la racine du dépôt.
-- Ajouter public/_redirects (ou remplacer son contenu par celui fourni).
-- Supprimer les cinq fichiers listés ci-dessus.
-- Déployer depuis la racine du projet avec : npx wrangler deploy
-
-Le réglage html_handling = "drop-trailing-slash" sert les pages de dossier
-sans slash final et redirige les anciennes URL .html vers les URL propres.
+Les anciennes copies racine index.html, app.js et style.css ont été retirées du ZIP.
+Les seules ressources publiées sont celles du dossier public/.
+Ne supprimez pas les fichiers index.html à l'intérieur des dossiers public/.
