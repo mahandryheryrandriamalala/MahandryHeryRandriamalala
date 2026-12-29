@@ -1,0 +1,12 @@
+Esory ireto fichiers efa dika mitovy/anciennes versions ireto:
+
+MahandryHeryRandriamalala-main/index.html
+MahandryHeryRandriamalala-main/app.js
+MahandryHeryRandriamalala-main/style.css
+MahandryHeryRandriamalala-main/public/apropos.html
+MahandryHeryRandriamalala-main/public/competences.html
+MahandryHeryRandriamalala-main/public/contact.html
+MahandryHeryRandriamalala-main/public/projets.html
+MahandryHeryRandriamalala-main/public/licence.html
+
+Aza fafana ny public/index.html sy ny dossiers public/*/index.html; ireo no routes tokana ampiasaina.
