@@ -1,12 +1,29 @@
-Esory ireto fichiers efa dika mitovy/anciennes versions ireto:
+IMPORTANT — SUPPRIMER CES FICHIERS DE public/ DANS LE PROJET PRINCIPAL
 
-MahandryHeryRandriamalala-main/index.html
-MahandryHeryRandriamalala-main/app.js
-MahandryHeryRandriamalala-main/style.css
-MahandryHeryRandriamalala-main/public/apropos.html
-MahandryHeryRandriamalala-main/public/competences.html
-MahandryHeryRandriamalala-main/public/contact.html
-MahandryHeryRandriamalala-main/public/projets.html
-MahandryHeryRandriamalala-main/public/licence.html
+Ces fichiers sont des doublons des pages dans les dossiers correspondants.
+Les conserver crée un conflit de routage et peut afficher les URL avec .html.
 
-Aza fafana ny public/index.html sy ny dossiers public/*/index.html; ireo no routes tokana ampiasaina.
+public/apropos.html
+public/competences.html
+public/contact.html
+public/projets.html
+public/licence.html
+
+NE PAS supprimer les pages canoniques suivantes :
+public/apropos/index.html
+public/competences/index.html
+public/contact/index.html
+public/projets/index.html
+public/licence/index.html
+
+Conserver également public/index.html, public/projet-001/index.html et
+public/projet-002/index.html.
+
+Après application :
+- Remplacer le wrangler.toml à la racine du dépôt.
+- Ajouter public/_redirects (ou remplacer son contenu par celui fourni).
+- Supprimer les cinq fichiers listés ci-dessus.
+- Déployer depuis la racine du projet avec : npx wrangler deploy
+
+Le réglage html_handling = "drop-trailing-slash" sert les pages de dossier
+sans slash final et redirige les anciennes URL .html vers les URL propres.
