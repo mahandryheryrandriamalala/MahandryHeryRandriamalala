@@ -1,0 +1,19 @@
+MAHANDRY HERY — SEO PATCH
+
+Copiez les dossiers/fichiers de ce patch dans le dossier public/ du projet en conservant les chemins. Remplacez les fichiers existants.
+
+Fichiers modifiés :
+- robots.txt
+- sitemap.xml
+- index.html
+- apropos/index.html
+- competences/index.html
+- projets/index.html
+- projet-001/index.html
+- projet-002/index.html
+- contact/index.html
+- licence/index.html
+
+Puis déployez le site. Ensuite, ajoutez https://mg.mahandryheryrandriamalala.workers.dev/sitemap.xml dans Google Search Console et Bing Webmaster Tools, puis demandez l’indexation de la page d’accueil et des pages principales.
+
+L’indexation n’est pas instantanée et aucun outil ne peut garantir une présence dans tous les résultats de recherche. La validation de propriété des moteurs de recherche doit être faite par le propriétaire du site.
